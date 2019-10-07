@@ -13,3 +13,10 @@
 ## Download a TensorFlow Docker image
 
 [https://www.tensorflow.org/install/docker#download_a_tensorflow_docker_image](https://www.tensorflow.org/install/docker#download_a_tensorflow_docker_image)
+
+## Open a container
+
+`git clone git@github.com:UMich-BipedLab/docker_images.git
+cd semantic_mapping_melodic
+docker build --tag umrobotics/semantic_mapping_melodic .
+bash run_cuda_docker.bash [container_name]`

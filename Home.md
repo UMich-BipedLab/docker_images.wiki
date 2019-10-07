@@ -27,4 +27,5 @@
 ## Open the container
 
 `docker ps -a`
+
 `docker exec -it [container_name] /bin/bash`

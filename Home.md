@@ -9,3 +9,6 @@
 ## Manage Docker as a non-root user
 
 [https://docs.docker.com/install/linux/linux-postinstall/](https://docs.docker.com/install/linux/linux-postinstall/)
+
+## Install TensorFlow Docker Image
+[https://hub.docker.com/r/tensorflow/tensorflow/](https://hub.docker.com/r/tensorflow/tensorflow/)

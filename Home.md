@@ -1,11 +1,11 @@
-# Install Docker CE
+## Install Docker CE
 
 [https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-docker-ce](https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-docker-ce)
 
-# Install nvidia-docker 2.0
+## Install nvidia-docker 2.0
 
 [https://github.com/nvidia/nvidia-docker/wiki/Installation-(version-2.0)](https://github.com/nvidia/nvidia-docker/wiki/Installation-(version-2.0))
 
-# Manage Docker as a non-root user
+## Manage Docker as a non-root user
 
 [https://docs.docker.com/install/linux/linux-postinstall/](https://docs.docker.com/install/linux/linux-postinstall/)

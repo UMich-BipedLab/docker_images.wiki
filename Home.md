@@ -16,7 +16,7 @@
 
 ## Open a container
 
-`git clone git@github.com:UMich-BipedLab/docker_images.git
-cd semantic_mapping_melodic
-docker build --tag umrobotics/semantic_mapping_melodic .
-bash run_cuda_docker.bash [container_name]`
+`git clone git@github.com:UMich-BipedLab/docker_images.git`
+`cd semantic_mapping_melodic`
+`docker build --tag umrobotics/semantic_mapping_melodic .`
+`bash run_cuda_docker.bash [container_name]`

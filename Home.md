@@ -14,7 +14,7 @@
 
 [https://www.tensorflow.org/install/docker#download_a_tensorflow_docker_image](https://www.tensorflow.org/install/docker#download_a_tensorflow_docker_image)
 
-## Create a container
+## Create a container (example)
 
 `git clone git@github.com:UMich-BipedLab/docker_images.git`
 
@@ -29,3 +29,10 @@
 `docker ps -a`
 
 `docker exec -it [container_name] /bin/bash`
+
+## If you need to use sudo, just enter docker as root
+`docker exec -u root -it [container_name] /bin/bash`
+
+## when you restart the machine and need to start your old docker container
+`docker ps -a`  --> Find you old container name
+`docker start [container_name]`

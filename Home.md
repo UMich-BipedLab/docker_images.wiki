@@ -37,3 +37,7 @@
 `docker ps -a`  --> Find you old container name
 
 `docker start [container_name]`
+
+
+## The way to mount your disk to a container
+* before your launch the new container: https://github.com/UMich-BipedLab/docker_images/blob/ef277bfb54a9a12b9055a95ede0d781320823498/cvo_gpu/run_cuda_docker.bash#L16

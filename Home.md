@@ -1,3 +1,7 @@
+## What is a docker image? What is a docker container?
+[Stackoverflow answer](https://stackoverflow.com/questions/23735149/what-is-the-difference-between-a-docker-image-and-a-container)
+
+
 ## Install Docker CE
 
 [https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-docker-ce](https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-docker-ce)

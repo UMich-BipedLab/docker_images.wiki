@@ -46,3 +46,6 @@
 ## The way to mount your disk to a container
 * before your launch the new container: use `docker run` with disk mounting  https://github.com/UMich-BipedLab/docker_images/blob/ef277bfb54a9a12b9055a95ede0d781320823498/cvo_gpu/run_cuda_docker.bash#L16
 * to a running container: use `docker stop [container_name]` to stop and then use `docker commit [container_name]`  to launch the container again, with disk mounting command in `docker run`
+
+## How to use Tmux and Docker together?
+It is recommended to open a new tmux session first, and open docker container inside tmux.
